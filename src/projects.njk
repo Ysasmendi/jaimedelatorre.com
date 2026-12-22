@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Projects
+description: Projects by Jaime de la Torre, including Orbe, an interactive 3D atlas of borders.
+section: projects
+permalink: /projects/
+eleventyComputed:
+  cover: "{{ projects[0].image }}"
+  coverAlt: "{{ projects[0].imageAlt }}"
+---
+<section class="text-page wrap">
+  <h1>Projects</h1>
+  {% for project in projects %}
+  <article class="project" id="{{ project.id }}">
+    <a class="project-link" href="{{ project.url }}" aria-labelledby="{{ project.id }}-action" aria-describedby="{{ project.id }}-subtitle">
+      <img src="{{ project.image }}" alt="{{ project.imageAlt }}" width="{{ project.width }}" height="{{ project.height }}"{% if not loop.first %} loading="lazy"{% endif %}>
+      <div class="project-copy">
+        <h2>{{ project.name }}</h2>
+        <p class="project-subtitle" id="{{ project.id }}-subtitle">{{ project.subtitle }}</p>
+        <p class="project-description">{{ project.description }}</p>
+        <p class="project-action" id="{{ project.id }}-action">Explore {{ project.name }} <span aria-hidden="true">↗</span>{% if project.language %} <span class="project-language">In {{ project.language }}</span>{% endif %}</p>
+      </div>
+    </a>
+  </article>
+  {% endfor %}
+</section>

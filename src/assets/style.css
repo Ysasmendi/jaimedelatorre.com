@@ -20,8 +20,8 @@ h1, h2 { font-weight: 500; letter-spacing: -.035em; }
 .site-header { min-height: 112px; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: clamp(32px, 5vw, 72px); border-bottom: 1px solid #becbe0; }
 .site-header.wrap { width: 100%; margin: 0; padding-left: 24px; padding-right: max(36px, (100vw - 1110px) / 2); font-family: D-DIN, 'Arial Narrow', sans-serif; }
 .wordmark { justify-self: start; font-size: 25px; line-height: 1.2; font-weight: 700; letter-spacing: .065em; white-space: nowrap; text-transform: uppercase; }
-.site-header nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 15px; color: var(--muted); }
-.site-header nav a { position: relative; display: grid; place-items: center; min-height: 44px; padding: 8px 12px; white-space: nowrap; text-transform: uppercase; letter-spacing: .18em; }
+.site-header nav { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); font-size: 15px; color: var(--muted); }
+.site-header nav a { position: relative; display: grid; place-items: center; min-height: 44px; padding: 8px 4px; white-space: nowrap; text-transform: uppercase; letter-spacing: .18em; }
 .site-header nav a + a::before { content: ''; position: absolute; left: 0; top: 14px; bottom: 14px; width: 1px; background: #becbe0; }
 .site-header nav a[aria-current] { color: var(--accent); font-weight: 650; }
 .home-page { height: 100svh; overflow: hidden; display: flex; flex-direction: column; }
@@ -100,6 +100,15 @@ h1, h2 { font-weight: 500; letter-spacing: -.035em; }
 .copy-status { min-height: 1.5em; margin-top: 8px; color: var(--muted); font-size: 13px; }
 .social-links { display: flex; gap: 28px; margin-top: 26px; font-size: 14px; color: var(--muted); }
 .social-links span { margin-left: 5px; }
+.project { border-top: 1px solid var(--line); padding-block: 34px; }
+.project-link { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.project-link img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.project-link h2 { font-size: 28px; line-height: 1.25; }
+.project-subtitle { margin-top: 5px; color: var(--ink); font-size: 17px; }
+.project-description { max-width: 46ch; margin-top: 18px; color: var(--muted); }
+.project-action { margin-top: 24px; color: var(--accent); font-size: 15px; }
+.project-language { margin-left: 12px; color: var(--muted); font-size: 13px; }
+.project-link:focus-visible h2 { color: var(--accent); }
 .article-list { max-width: 740px; }
 .article-row { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 20px; border-top: 1px solid var(--line); padding-block: 25px; }
 .article-icon { color: var(--accent); padding-top: 3px; }
@@ -145,19 +154,27 @@ h1, h2 { font-weight: 500; letter-spacing: -.035em; }
 }
 @media (max-width: 1000px) {
   .wrap { width: calc(100% - 72px); }
+  .site-header { grid-template-columns: 1fr; gap: 16px; padding-block: 24px 14px; }
   .about-layout { grid-template-columns: minmax(210px, .8fr) minmax(0, 1.2fr); gap: 44px; }
   .career-heading { flex-wrap: wrap; gap: 4px 14px; }
 }
 @media (max-width: 900px) {
-  .site-header { grid-template-columns: 1fr; gap: 16px; padding-block: 24px 14px; }
-  .site-header nav { width: 100%; }
+  .project-link { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .project-link h2 { font-size: 24px; }
+  .project-description { font-size: 15px; }
+}
+@media (max-width: 760px) {
+  .project { padding-block: 24px; }
+  .project-link { grid-template-columns: 1fr; gap: 22px; }
+  .project-description { margin-top: 12px; }
+  .project-action { margin-top: 18px; }
 }
 @media (max-width: 680px) {
   .wrap { width: calc(100% - 40px); }
   .wordmark { font-size: clamp(14px, 4.05vw, 24px); }
   .site-header.wrap { padding-left: 20px; padding-right: 20px; }
   .site-header nav { font-size: 13px; }
-  .site-header nav a { padding-inline: 4px; letter-spacing: .16em; }
+  .site-header nav a { letter-spacing: .16em; }
   .about-layout { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); gap: 18px; padding-block: 18px; }
   .portrait { display: grid; grid-template-columns: 88px minmax(0, 1fr); align-items: center; gap: 20px; }
   .portrait-image { width: 88px; height: 88px; border-radius: 50%; overflow: hidden; }
@@ -177,6 +194,10 @@ h1, h2 { font-weight: 500; letter-spacing: -.035em; }
   .text-page { padding-top: 40px; }
   .text-page h1 { font-size: 28px; }
   .post { padding-top: 30px; }
+}
+@media (max-width: 440px) {
+  .site-header nav { grid-auto-columns: auto; font-size: clamp(12px, 3.4vw, 13px); }
+  .site-header nav a { letter-spacing: .12em; }
 }
 @media (max-height: 600px) and (max-width: 1000px) {
   .home-page { height: auto; min-height: 100svh; overflow: visible; }

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "orbe",
+    "name": "Orbe",
+    "subtitle": "An interactive 3D atlas of borders",
+    "description": "I built Orbe to explore why borders run where they do. Fly over Everest, where Nepal meets China, then trace the 25th meridian east between Egypt and Libya.",
+    "url": "https://orbe.dcycle-0170.chatgpt.site/",
+    "language": "Spanish",
+    "image": "/assets/projects/orbe.jpg",
+    "imageAlt": "Orbe’s globe centred on Africa, with borders colour-coded by the features they follow.",
+    "width": 1440,
+    "height": 900
+  }
+]

@@ -10,6 +10,7 @@ Personal website for Jaime de la Torre. Built with Eleventy and prepared for Git
 - `src/assets/timeline.js`: magnification and active year within the independently scrolling chronology.
 - `src/assets/about.js`: biography dialog.
 - `src/blog.njk`: blog index.
+- `src/_data/projects.json`: projects in display order at `/projects/`. Store screenshots in `src/assets/projects/`. The first project supplies the social preview. Each ID provides a direct link such as `/projects/#orbe`.
 - `src/contact.njk`: email and social links.
 - `src/assets/style.css`: layout and typography.
 

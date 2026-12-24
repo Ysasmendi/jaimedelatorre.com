@@ -2,7 +2,16 @@
   {
     "company": "Dcycle",
     "dates": "2025 — Now",
-    "description": "Advisor"
+    "roles": [
+      {
+        "title": "Advisor",
+        "dates": "From 2027"
+      },
+      {
+        "title": "COO",
+        "dates": "2025 — 2026"
+      }
+    ]
   },
   {
     "company": "Reby",

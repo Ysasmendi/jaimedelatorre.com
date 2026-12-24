@@ -88,6 +88,11 @@ h1, h2 { font-weight: 500; letter-spacing: -.035em; }
 .career-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }
 .career-heading h2 { font-size: 18px; line-height: 1.4; }
 .career-item p { margin-top: 4px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.career-roles { list-style: none; margin: 6px 0 0; padding: 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.career-roles li { position: relative; display: flex; align-items: baseline; gap: 12px; padding: 3px 0 3px 19px; }
+.career-roles li::before { content: ''; position: absolute; top: 12px; left: 0; width: 7px; height: 7px; background: var(--paper); border: 1.5px solid #a9b8d0; border-radius: 50%; }
+.career-roles li:not(:last-child)::after { content: ''; position: absolute; top: 19px; bottom: -12px; left: 3px; width: 1px; background: var(--line); }
+.role-dates { font-size: 13px; font-variant-numeric: tabular-nums; }
 .text-page { padding-top: 66px; padding-bottom: 100px; }
 .text-page h1 { font-size: 32px; line-height: 1.25; margin-bottom: 34px; }
 .empty-note { color: var(--muted); }

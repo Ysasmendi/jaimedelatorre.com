@@ -10,5 +10,16 @@
     "imageAlt": "Orbe’s globe centred on Africa, with borders colour-coded by the features they follow.",
     "width": 1440,
     "height": 900
+  },
+  {
+    "id": "libreai",
+    "name": "LibreAI",
+    "subtitle": "Your choice of assistant, one AirPod press away",
+    "description": "I built LibreAI to choose which assistant opens on Android when I press and hold an AirPod, using LibrePods. Go straight to the same one, or pick from your favorites on each press.",
+    "url": "https://github.com/Ysasmendi/libreAI",
+    "image": "/assets/projects/libreai.jpg",
+    "imageAlt": "Illustration of LibreAI’s main screen, set to ask which of three favorite assistants to open on each AirPod press.",
+    "width": 1440,
+    "height": 900
   }
 ]

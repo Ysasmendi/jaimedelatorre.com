@@ -37,6 +37,11 @@ section: about
         <div class="career-content">
           <div class="career-heading"><h2>{{ job.company }}</h2></div>
           {% if job.description %}<p>{{ job.description }}</p>{% endif %}
+          {% if job.roles %}
+          <ul class="career-roles" aria-label="Roles at {{ job.company }}">
+            {% for role in job.roles %}<li><span>{{ role.title }}</span> <span class="role-dates">{{ role.dates }}</span></li>{% endfor %}
+          </ul>
+          {% endif %}
         </div>
       </li>
       {% endfor %}

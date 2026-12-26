@@ -10,7 +10,7 @@ Personal website for Jaime de la Torre. Built with Eleventy and prepared for Git
 - `src/assets/timeline.js`: magnification and active year within the independently scrolling chronology.
 - `src/assets/about.js`: biography dialog.
 - `src/blog.njk`: blog index.
-- `src/_data/projects.json`: projects in display order at `/projects/`. Store screenshots in `src/assets/projects/`. The first project supplies the social preview. Each ID provides a direct link such as `/projects/#orbe`. The LibreAI image is an illustration rendered at 1440 × 900 from `scripts/libreai-card.html`.
+- `src/_data/projects.json`: projects in display order at `/projects/`. Store screenshots in `src/assets/projects/`. The first project supplies the social preview. Each ID provides a direct link such as `/projects/#orbe`. The LibreAI image is an illustration rendered at 1440 × 900 from `scripts/libreai-card.html`. The Minibarajas image is a 1440 × 900 screenshot of the site in daylight (`?luz=dia`) playing its built-in recording of real traffic.
 - `src/contact.njk`: email and social links.
 - `src/assets/style.css`: layout and typography.
 

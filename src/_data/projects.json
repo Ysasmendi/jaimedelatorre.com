@@ -21,5 +21,17 @@
     "imageAlt": "Illustration of LibreAI’s main screen, set to ask which of three favorite assistants to open on each AirPod press.",
     "width": 1440,
     "height": 900
+  },
+  {
+    "id": "minibarajas",
+    "name": "Minibarajas",
+    "subtitle": "Madrid-Barajas airport in live pixel art",
+    "description": "I built Minibarajas to watch Madrid’s airport as a tiny pixel art model, where real aircraft land, taxi and take off in real time, each one drawn to match its actual model and airline.",
+    "url": "https://minibarajas.jaimedelatorre.com/",
+    "language": "Spanish",
+    "image": "/assets/projects/minibarajas.jpg",
+    "imageAlt": "Minibarajas showing three airliners taxiing past Terminal 3 in isometric pixel art, beside a list of the airport’s traffic.",
+    "width": 1440,
+    "height": 900
   }
 ]
